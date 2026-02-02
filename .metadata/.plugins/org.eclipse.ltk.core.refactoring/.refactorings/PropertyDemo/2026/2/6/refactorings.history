@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.example.demo.appInfoService&apos; to &apos;AppInfoService&apos;&#x0D;&#x0A;- Original project: &apos;PropertyDemo&apos;&#x0D;&#x0A;- Original element: &apos;com.example.demo.appInfoService&apos;&#x0D;&#x0A;- Renamed element: &apos;com.example.demo.AppInfoService&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;appInfoService&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.demo{appInfoService.java[appInfoService" matchStrategy="1" name="AppInfoService" qualified="false" references="true" similarDeclarations="false" stamp="1770053783135" textual="false" version="1.0"/>
+</session>

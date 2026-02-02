@@ -1,0 +1,33 @@
+{"properties": [
+  {
+    "name": "employee.name",
+    "type": "java.lang.String",
+    "description": "A description for 'employee.name'"
+  },
+  {
+    "name": "employee.salary",
+    "type": "java.lang.String",
+    "description": "A description for 'employee.salary'"
+  }
+]} "description": "A description for 'employee.name'"
+  },
+  {
+    "name": "employee.salary",
+    "type": "java.lang.String",
+    "description": "A description for 'employee.salary'"
+  }
+]} "description": "A description for 'employee.name'"
+  },
+  {
+    "name": "employee.salary",
+    "type": "java.lang.String",
+    "description": "A description for 'employee.salary'"
+  }
+]} "description": "A description for 'employee.name'"
+  },
+  {
+    "name": "employee.salary",
+    "type": "java.lang.String",
+    "description": "A description for 'employee.salary'"
+  }
+]}

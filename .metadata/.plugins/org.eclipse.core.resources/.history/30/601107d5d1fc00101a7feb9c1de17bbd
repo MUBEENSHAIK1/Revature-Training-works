@@ -1,0 +1,2 @@
+spring.application.name=fieldInjectiondemo1
+server.port=7866

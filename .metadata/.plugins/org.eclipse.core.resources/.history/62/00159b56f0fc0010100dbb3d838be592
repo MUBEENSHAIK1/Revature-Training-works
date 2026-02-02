@@ -1,0 +1,24 @@
+package com.example.demo;
+import org.springframework.stereotype.Service;
+
+@Service
+
+public class StripeGateway implements paymentGateway {
+
+    private final MobilePhone mobilePhone;
+
+    StripeGateway(MobilePhone mobilePhone) {
+        this.mobilePhone = mobilePhone;
+    }
+
+	@Override
+	public void pay(double amount) {
+		// TODO Auto-generated method stub
+		System.out.println("  ");
+		
+	}
+	
+	
+	
+
+}
